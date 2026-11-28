@@ -1,7 +1,7 @@
 venv/
 data/raw/era5
 data/raw/imgw
-data/processed
+data/processed/final_dataset.csv
 *.tif
 *.nc
 *.parquet
