@@ -12,6 +12,7 @@ OUTPUTS_DIR = BASE_DIR / "outputs"
 
 # Pliki danych wejściowych (raw)
 ERA5_NETCDF_PATH = RAW_DATA_DIR / "krakow_era5_2000_2025.nc"
+ERA5_METEO_PATH = RAW_DATA_DIR / "krakow_era5_meteo_2022_2025.nc"
 BALICE_PATH = RAW_DATA_DIR / "krakow_balice_imgw_2000_2025.csv"
 OBSERWATORIUM_PATH = RAW_DATA_DIR / "krakow_obserwatorium_imgw_2000_2025.csv"
 DEM_RASTER_PATH = RAW_DATA_DIR / "krakow_dem.tif"
@@ -25,13 +26,17 @@ TEST_DATA_PATH = PROCESSED_DATA_DIR / "test_2022.parquet"
 
 # Cechy wejściowe i zmienna celu
 FEATURE_COLUMNS = [
-    'temp_era5',
-    'altitude',
-    'urban_fraction_500m',
-    'sin_hour',
-    'cos_hour',
-    'sin_doy',
-    'cos_doy'
+    "altitude",
+    "urban_fraction_500m",
+    "temp_era5",
+    "wind_speed_era5",
+    "dewpoint_depression",
+    "ssrd_wm2",
+    "strd_wm2",
+    "sin_hour",
+    "cos_hour",
+    "sin_doy",
+    "cos_doy",
 ]
 TARGET_COLUMN = 'temp_ground'
 

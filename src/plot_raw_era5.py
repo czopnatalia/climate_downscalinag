@@ -26,16 +26,16 @@ fig, ax = plt.subplots(figsize=(8, 6))
 # Rysowanie oczek ERA5
 im = ax.imshow(temp_c, cmap="turbo", extent=extent, origin="upper")
 
-# Wypisanie temperatur w każdym oczku
-for r, lat in enumerate(lats):
-    for c, lon in enumerate(lons):
-        wartosc = temp_c[r, c]
-        ax.text(
-            lon, lat, f"{wartosc:.1f} °C",
-            color="white", ha="center", va="center",
-            fontweight="bold", fontsize=10,
-            bbox=dict(boxstyle="round,pad=0.2", facecolor="black", alpha=0.45)
-        )
+# # Wypisanie temperatur w każdym oczku
+# for r, lat in enumerate(lats):
+#     for c, lon in enumerate(lons):
+#         wartosc = temp_c[r, c]
+#         ax.text(
+#             lon, lat, f"{wartosc:.1f} °C",
+#             color="white", ha="center", va="center",
+#             fontweight="bold", fontsize=10,
+#             bbox=dict(boxstyle="round,pad=0.2", facecolor="black", alpha=0.45)
+#         )
 
 # 3. Naniesienie granic administracyjnych Krakowa
 granice.boundary.plot(ax=ax, color="black", linewidth=2.0, linestyle="--", label="Granice Krakowa")
